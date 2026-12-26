@@ -1,0 +1,8 @@
+Package: ${PACKAGE_NAME}
+Version: ${PACKAGE_VERSION}
+Architecture: ${PACKAGE_ARCH}
+Section: x11
+Priority: optional
+Maintainer: ${APP_MAINTAINER}
+Depends: ${shlibs:Depends}, libxkbcommon0, libwayland-client0
+Description: ${APP_DISPLAY_NAME}

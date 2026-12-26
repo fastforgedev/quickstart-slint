@@ -1,0 +1,11 @@
+[package]
+name = "quickstart-slint"
+version = "0.1.0"
+edition = "2024"
+description = "Quickstart template for building, packaging, and publishing Slint (Rust) apps with Fastforge"
+homepage = "https://fastforge.dev"
+license = "MIT"
+authors = ["Fastforge <team@fastforge.dev>"]
+
+[dependencies]
+slint = "1.19"
